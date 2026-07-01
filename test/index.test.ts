@@ -4,17 +4,17 @@ const TEST_URL = 'http://example.com';
 const DEFAULT_PAGINATION = {
   page: 1,
   perPage: 10,
-};
-const DEFAULT_FILTER = {};
+} as const;
+const DEFAULT_FILTER = {} as const;
 const DEFAULT_ORDERING = {
   field: 'id',
   order: 'ASC',
-};
+} as const;
 const DEFAULT_LIST_PARAMS = {
   filter: DEFAULT_FILTER,
   sort: DEFAULT_ORDERING,
   pagination: DEFAULT_PAGINATION,
-};
+} as const;
 const DEFAULT_RESPONSE = {
   status: 200,
   headers: {},

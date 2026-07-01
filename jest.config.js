@@ -1,9 +1,15 @@
+/** @type {import('ts-jest').JestConfigWithTsJest} */
 module.exports = {
-  globals: {
-    'ts-jest': {
-      diagnostics: {
-        warnOnly: true,
+  preset: 'ts-jest',
+  testEnvironment: 'jsdom',
+  testMatch: ['**/test/**/*.test.ts'],
+  setupFiles: ['<rootDir>/test/setup.ts'],
+  transform: {
+    '^.+\\.tsx?$': [
+      'ts-jest',
+      {
+        tsconfig: 'tsconfig.json',
       },
-    },
+    ],
   },
 };

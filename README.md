@@ -99,7 +99,7 @@ to obtain token from django-rest-framework. User token is saved in `localStorage
 with previously saved user token to every request.
 
 ```javascrtipt
-import drfProvider, { jwtTokenAuthProvider, fetchJsonWithAuthJWTToken } from 'ra-data-django-rest-framework';
+import drfProvider, { jwtTokenAuthProvider, fetchJsonWithAuthJWTToken } from 'ra-data-django-rest-framework-5';
 
 const authProvider = jwtTokenAuthProvider()
 const dataProvider = drfProvider("/api", fetchJsonWithAuthJWTToken);
